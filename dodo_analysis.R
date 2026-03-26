@@ -168,7 +168,7 @@ print(round(oxf_dist, 4))
 # ---- B1. Load MarkMyBird TPS data ----
 
 bird_landmarks <- readland.tps(
-  "Data/MacrobirdBeakLandmarks_all.tps",
+  "Data/MarkMyBird_all.tps",
   specID = "ID"
 )
 

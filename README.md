@@ -15,7 +15,7 @@ The script is divided into four parts:
 | Part | Description |
 |------|-------------|
 | A | Inter-observer reliability — PCA and Procrustes distances between group members' landmark placements on each specimen |
-| B | Dodo in avian morphospace — Procrustes superimposition against the MacroMorphoBank (MMB) reference dataset, PCA, and proximity to nearest species |
+| B | Dodo in avian morphospace — Procrustes superimposition against the MarkMyBird (MMB) reference dataset, PCA, and proximity to nearest species |
 | C | Columbidae comparison — Mahalanobis distance test of whether the Dodo falls within the pigeon morphospace |
 | D | Trophic niche prediction — Random forest classification using AVONET trophic categories, and bird family proximity analysis |
 
@@ -25,7 +25,7 @@ The script is divided into four parts:
 |---|---|
 | `Data/CPH/` | Observer landmark files (`.fcsv`) for the Copenhagen specimen |
 | `Data/Oxford/` | Observer landmark files (`.fcsv`) for the Oxford specimen |
-| `Data/MacrobirdBeakLandmarks_all.tps` | MacroMorphoBank beak landmark dataset (stored via Git LFS) |
+| `Data/MarkMyBird_all.tps` | MarkMyBird 3D beak landmark dataset (stored via Git LFS) |
 | `Data/AVONET Supplementary dataset 1-2.csv` | AVONET morphological and ecological trait database |
 | `Data/MMB_species.csv` | Species metadata for the MMB dataset |
 | `Output/meanShape.csv` | Mean landmark configuration for each Dodo specimen |
@@ -33,7 +33,7 @@ The script is divided into four parts:
 
 ### Data sources
 
-- **MacroMorphoBank (MMB):** Crouch, N.M.A. et al. (2022). *A morphospace of avian beak shape*, Nature Communications. The `.tps` file is stored via Git LFS due to its size (~114 MB).
+- **MarkMyBird (MMB):** Cooney, C.R. et al. (2017). *Mega-evolutionary dynamics of the adaptive radiation of birds*, Nature, 542, 344–347. doi:10.1038/nature21074. The `.tps` file is stored via Git LFS due to its size (~114 MB).
 - **AVONET:** Tobias, J.A. et al. (2022). *AVONET: morphological, ecological and geographical data for all birds*, Ecology Letters.
 
 ## Requirements
